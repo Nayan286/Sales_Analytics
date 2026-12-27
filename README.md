@@ -1,7 +1,5 @@
 # 📊 Sales Data Analytics Dashboard | Excel Project
 
-##Dashboard ->
-
 <img width="986" height="514" alt="Screenshot 2026-12-27 163654" src="https://github.com/user-attachments/assets/4a43005d-473c-45e7-abac-a5f44821c279" />
 
 ## 1. Project Overview
